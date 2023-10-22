@@ -15,7 +15,7 @@ In this iteration, key milestones include finalizing the homepage's design and i
 
 
 ## Acceptance Criteria
-1. All tasks were recorded on the [Project Board for Iteration 2](https://github.com/orgs/Marvel-Universe/projects/1/views/4).
+1. All tasks were recorded on the [Project Board for Iteration 3](https://github.com/orgs/Marvel-Universe/projects/1/views/4).
 2. The homepage features engaging illustrations of Marvel characters, series, and comics.
 3. Users can perform alphabetical searches for characters, comics, and series.
 4. The navigation bar allows users to easily move between different sections of the website.
