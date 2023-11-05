@@ -19,3 +19,9 @@ This iteration focuses on two key milestones: providing users with detailed desc
 3. The displayed information includes relevant and detailed content about the chosen comics and series.
 4. Authenticated users can mark their favorite series and comics.
 5. Authenticated users are able to submit reviews for comics and series, and the functionality works as expected without issues.
+
+
+### Style Checkers
+Pylint: A widely used tool for checking Python code quality, often used for adhering to PEP 8 standards.
+Flake8: Combines multiple tools including PyFlakes, pycodestyle, and McCabe to check code against PEP 8 and other style guides.
+Black: A Python code formatter that reformats code to comply with PEP 8 standards automatically.
