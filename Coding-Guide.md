@@ -35,7 +35,7 @@ Our project uses this docstring style following a format inspired by Google's do
 * Improved Readability: The structured format enhances the readability of docstrings, making it easier for developers, contributors, and also the users to understand the purpose and usage of our code.
 * Improved Collaboration: This style is inspired by industry standards, making it easier for our team members to understand and work with the codebase.
 
-### Example:
+### Example: Google-inspired Docstring
 
 ```
 """
