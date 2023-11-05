@@ -11,17 +11,15 @@ Our project follows clear code formatting. We use 4-space indentation, keep line
 5. `Consistency in Comparison Operators`: We maintain consistency in the use of comparison operators, using either '==' or '===' for equality checks based on the language's standards and project requirements.
 
 
-## Milestone
-This iteration focuses on two key milestones: providing users with detailed descriptions of selected comics and series for an enhanced experience, and implementing features for authenticated users to mark favorites and submit reviews, ensuring smooth interaction within the platform.
+## Naming Convention
 
 
-## Acceptance Criteria
-1. All tasks were recorded on the [Project Board for Iteration 4](https://github.com/orgs/Marvel-Universe/projects/1/views/5).
-2. Users can seamlessly navigate from the homepage to detailed descriptions of selected comics and series.
-3. The displayed information includes relevant and detailed content about the chosen comics and series.
-4. Authenticated users can mark their favorite series and comics.
-5. Authenticated users are able to submit reviews for comics and series, and the functionality works as expected without issues.
 
+## Docstring style
+
+
+
+## Type hints
 
 ## Style Checkers
 `Pylint`: A widely used tool for checking Python code quality, often used for adhering to PEP 8 standards.
