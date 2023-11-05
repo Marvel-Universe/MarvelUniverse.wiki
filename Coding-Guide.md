@@ -23,8 +23,6 @@ Our project follows clear code formatting. We use 4-space indentation, keep line
 3. Function, Method and Variables Names:
 * Use lowercase letters with words separated by underscores.
 * Be descriptive of the function or method's purpose.
-4. Use pylint and flake8: to ensure that your code not only follows naming conventions but also maintains a high standard of quality and consistency.
-
 
 
 
