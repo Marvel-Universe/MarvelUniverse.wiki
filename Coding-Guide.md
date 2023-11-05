@@ -4,11 +4,11 @@ Our project strictly follows a consistent code formatting approach, favoring rea
 Our project follows clear code formatting. We use 4-space indentation, keep lines within 80 characters for readability, and insert blank lines to separate sections. Printing the project reveals an organized and readable structure, making the code more manageable.
 
 ## Condition Style
-1. `Clear and Readable Conditions`: Conditions are written with a focus on readability. We aim to make them clear and easily understandable to anyone reviewing the code.
-2. `Use of Parentheses`: We employ parentheses around conditions, especially when they involve multiple logical operators. This helps to explicitly define the order of operations and enhances readability.
-3. `Avoiding Complex Nested Conditions`: Where possible, we aim to avoid deeply nested or overly complex conditions. Instead, we break down complex conditions into simpler, more manageable parts. This helps to improve code readability and maintainability.
-4. `Meaningful Variable and Function Names`: Meaningful names for variables and functions are used within conditions, making the purpose of the condition clearer without the need for excessive commenting.
-5. `Consistency in Comparison Operators`: We maintain consistency in the use of comparison operators, using either '==' or '===' for equality checks based on the language's standards and project requirements.
+1. `Clear and Readable Conditions`  Conditions are written with a focus on readability. We aim to make them clear and easily understandable to anyone reviewing the code.
+2. `Use of Parentheses`  We employ parentheses around conditions, especially when they involve multiple logical operators. This helps to explicitly define the order of operations and enhances readability.
+3. `Avoiding Complex Nested Conditions`  Where possible, we aim to avoid deeply nested or overly complex conditions. Instead, we break down complex conditions into simpler, more manageable parts. This helps to improve code readability and maintainability.
+4. `Meaningful Variable and Function Names`  Meaningful names for variables and functions are used within conditions, making the purpose of the condition clearer without the need for excessive commenting.
+5. `Consistency in Comparison Operators`  We maintain consistency in the use of comparison operators, using either '==' or '===' for equality checks based on the language's standards and project requirements.
 
 
 ## Naming Convention
