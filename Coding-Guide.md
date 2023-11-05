@@ -31,6 +31,30 @@ Our project follows clear code formatting. We use 4-space indentation, keep line
 
 
 ## Type hints
+## Benefits of Using Type Hints in Our Python Project
+
+- **Improved Code Readability:** Type hints make our code more self-explanatory, helping developers quickly understand the expected types of variables, function arguments, and return values.
+
+## Example: Adding Type Hints to a Python Function
+
+Consider the following Python code as an example of how to add type hints to a function to enhance code readability and maintainability:
+
+## Handling HTTP GET Requests in Homepage View
+
+```python
+def get(self, request: HttpRequest) -> HttpResponse:
+    """
+    Handle HTTP GET requests for the homepage view.
+
+    Parameters:
+        request (HttpRequest): The HTTP request object.
+
+    Returns:
+        HttpResponse: The HTTP response containing the rendered homepage template.
+
+    This method handles GET requests to the homepage view. It retrieves characters, comics, and series based on the 'get_search' query parameter, if present, and populates the context for rendering the homepage template.
+    """
+```
 
 ## Style Checkers
 `Pylint`: A widely used tool for checking Python code quality, often used for adhering to PEP 8 standards.
