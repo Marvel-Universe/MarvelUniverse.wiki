@@ -1,4 +1,4 @@
-## Coding Standards
+# Coding Standards
 Our project maintains consistent naming conventions, employs descriptive comments, prioritizes error handling, and utilizes version control for enhanced collaboration and reliability.
 ### Code layout
 Our project follows clear code formatting. We use 4-space indentation, keep lines within 80 characters for readability, and insert blank lines to separate sections. Printing the project reveals an organized and readable structure, making the code more manageable.
@@ -21,7 +21,7 @@ This iteration focuses on two key milestones: providing users with detailed desc
 5. Authenticated users are able to submit reviews for comics and series, and the functionality works as expected without issues.
 
 
-### Style Checkers
-Pylint: A widely used tool for checking Python code quality, often used for adhering to PEP 8 standards.
-Flake8: Combines multiple tools including PyFlakes, pycodestyle, and McCabe to check code against PEP 8 and other style guides.
-Black: A Python code formatter that reformats code to comply with PEP 8 standards automatically.
+## Style Checkers
+`Pylint`: A widely used tool for checking Python code quality, often used for adhering to PEP 8 standards.
+`Flake8`: Combines multiple tools including PyFlakes, pycodestyle, and McCabe to check code against PEP 8 and other style guides.
+`Black`: A Python code formatter that reformats code to comply with PEP 8 standards automatically.
