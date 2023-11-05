@@ -31,15 +31,15 @@ Our project follows clear code formatting. We use 4-space indentation, keep line
 
 
 ## Type hints
-## Benefits of Using Type Hints in Our Python Project
+### Benefits of Using Type Hints in Our Python Project
 
 - **Improved Code Readability:** Type hints make our code more self-explanatory, helping developers quickly understand the expected types of variables, function arguments, and return values.
 
-## Example: Adding Type Hints to a Python Function
+### Example: Adding Type Hints to a Python Function
 
 Consider the following Python code as an example of how to add type hints to a function to enhance code readability and maintainability:
 
-## Handling HTTP GET Requests in Homepage View
+### Handling HTTP GET Requests in Homepage View
 
 ```python
 def get(self, request: HttpRequest) -> HttpResponse:
