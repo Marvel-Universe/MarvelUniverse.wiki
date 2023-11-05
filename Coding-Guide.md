@@ -12,6 +12,19 @@ Our project follows clear code formatting. We use 4-space indentation, keep line
 
 
 ## Naming Convention
+1. Python Files:
+* Use lower case letters only
+* separate words with underscores
+* Be descriptive of the file’s purpose
+2. Class name:
+* Use CamelCase for class names.
+* Start with a capital letter.
+* Be descriptive of the class's purpose.
+3. Function, Method and Variables Names:
+* Use lowercase letters with words separated by underscores.
+* Be descriptive of the function or method's purpose.
+4. Use pylint and flake8: to ensure that your code not only follows naming conventions but also maintains a high standard of quality and consistency.
+
 
 
 
