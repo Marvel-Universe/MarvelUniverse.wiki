@@ -27,6 +27,29 @@ Our project follows clear code formatting. We use 4-space indentation, keep line
 
 
 ## Docstring style
+Our project uses this docstring style following a format inspired by Google's documentation guidelines, and it can be seamlessly interpreted.
+
+
+### Benefits of using this Google-inspired docstring style in our project
+* Clarity and Consistency: By following a well-defined format, your project's documentation will be clear, consistent, and easy to read. This is especially important when multiple team members collaborate on the project.
+* Improved Readability: The structured format enhances the readability of docstrings, making it easier for developers, contributors, and also the users to understand the purpose and usage of our code.
+* Improved Collaboration: This style is inspired by industry standards, making it easier for our team members to understand and work with the codebase.
+
+Example:
+
+```
+"""
+Args:
+    param1: This is the first parameter.
+    param2: This represents the second parameter.
+
+Returns:
+    A description of what this function returns.
+
+Raises:
+    KeyError: If an exception is encountered.
+"""
+```
 
 
 
