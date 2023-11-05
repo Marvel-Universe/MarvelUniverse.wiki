@@ -23,5 +23,7 @@ This iteration focuses on two key milestones: providing users with detailed desc
 
 ## Style Checkers
 `Pylint`: A widely used tool for checking Python code quality, often used for adhering to PEP 8 standards.
+
 `Flake8`: Combines multiple tools including PyFlakes, pycodestyle, and McCabe to check code against PEP 8 and other style guides.
+
 `Black`: A Python code formatter that reformats code to comply with PEP 8 standards automatically.
