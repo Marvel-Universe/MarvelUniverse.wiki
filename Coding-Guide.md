@@ -1,4 +1,5 @@
 ## Coding Standards
+Our project maintains consistent naming conventions, employs descriptive comments, prioritizes error handling, and utilizes version control for enhanced collaboration and reliability.
 ### Code layout
 Our project follows clear code formatting. We use 4-space indentation, keep lines within 80 characters for readability, and insert blank lines to separate sections. Printing the project reveals an organized and readable structure, making the code more manageable.
 
