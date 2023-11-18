@@ -14,8 +14,9 @@ In Iteration 7, the project embarks on three pivotal milestones. Firstly, the im
 
 
 ## Acceptance Criteria
-1. Users can leave comments on characters, series, comics, and other platform content.
-2. Testing ensures accurate comment submission, display, and user interaction.
-3. Authenticated users can visit their own profiles.
-4. Testing ensures the accurate display of user information and a seamless user experience.
-5. The "About Us" page is successfully implemented, providing relevant information about the platform's purpose and the team.
+1. All tasks were recorded on the [Project Board for Iteration 7](https://github.com/orgs/Marvel-Universe/projects/1/views/8).
+2. Users can leave comments on characters, series, comics, and other platform content.
+3. Testing ensures accurate comment submission, display, and user interaction.
+4. Authenticated users can visit their own profiles.
+5. Testing ensures the accurate display of user information and a seamless user experience.
+6. The "About Us" page is successfully implemented, providing relevant information about the platform's purpose and the team.
