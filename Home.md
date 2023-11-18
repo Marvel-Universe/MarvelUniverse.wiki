@@ -1,5 +1,6 @@
 # Marvel Universe Wiki
-This is a wiki containing documentation for Marvel Universe
+This is a wiki containing documentation for Marvel Universe.
+Marvel Universe is a website designed to simplify the process of discovering, engaging, and reviews on Marvel series. It's like having a friendly guide by your side, helping you discover information, enjoy, and share your thoughts on all things Marvel. You're not just getting basic info here – it's a space where you can easily find any Marvel series and you're curious about. Read what others think, express your own opinions, and dive into the Marvel universe.
 
 ## Project Documentation
 * [[Requirements]]
