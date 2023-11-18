@@ -19,7 +19,7 @@ This is a wiki containing documentation for Marvel Universe
 
 ## Iteration Plans
 
-* [Project Board](https://github.com/orgs/Marvel-Universe/projects/4)
+* [Project Task Board](https://github.com/orgs/Marvel-Universe/projects/4)
 * [[Iteration 1]]
 * [[Iteration 2]]
 * [[Iteration 3]]
