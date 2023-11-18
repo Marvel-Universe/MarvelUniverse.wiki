@@ -11,6 +11,7 @@ This is a wiki containing documentation for Marvel Universe
 ## Design Documents
 * [Website Mock-up](https://www.figma.com/file/Wvt65InqZ3Gp9CX9xlUDHp/Marvel-Universe?type=design&node-id=0%3A1&mode=design&t=7plgw6rFLkbc505V-1)
 * [Domain model](https://miro.com/app/board/uXjVNdOa0Qo=/?share_link_id=514388665087)
+* [Project proposal slide]
 
 
 ## Iteration Plans
