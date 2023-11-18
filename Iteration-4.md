@@ -12,7 +12,7 @@ This iteration focuses on two key milestones: providing users with detailed desc
 
 
 ## Acceptance Criteria
-1. All tasks were recorded on the [Project Board for Iteration 4](https://github.com/orgs/Marvel-Universe/projects/1/views/5).
+1. All tasks were recorded on the [Project Board for Iteration 4](https://github.com/orgs/Marvel-Universe/projects/4/views/5).
 2. Users can seamlessly navigate from the homepage to detailed descriptions of selected comics and series.
 3. The displayed information includes relevant and detailed content about the chosen comics and series.
 4. Authenticated users can mark their favorite series and comics.
