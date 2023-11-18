@@ -1,4 +1,4 @@
-# Marvel Universe Wiki
+# Marvel Universe's Wiki
 
 ## Project documentation
 * [[Requirements]]
