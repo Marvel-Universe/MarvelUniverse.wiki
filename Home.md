@@ -1,7 +1,7 @@
 # Marvel Universe Wiki
 This is a wiki containing documentation for Marvel Universe
 
-## Project documentation
+## Project Documentation
 * [[Requirements]]
 * [[User stories]]
 * [[Vision Statement]]
