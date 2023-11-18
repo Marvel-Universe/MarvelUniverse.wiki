@@ -24,8 +24,9 @@ The application will be implemented in 8 iterations. Each iteration has a durati
 | 6           |  Display list of user's favorites. | 
 |             |  Authentication user can take a quiz. |
 |             |  Authenticated users can view quiz results and rankings. |
-| 7           |  Authentication user can create a post. | 
-|             |  Authentication user can like a post. |
+| 7           |  User can comment on an all context. | 
+|             |  Authentication user can visit their own profile. |
+|             |  Implement about us page |
 | 8           |  Review and test the entire application for any remaining issues. |
 |             |  Deploy the web application for public access. |
 | 9           |  Presentation. |
@@ -53,8 +54,8 @@ The application will be implemented in 8 iterations. Each iteration has a durati
 | 6             | Have list page of user's favorite.        |
 |               | Have quiz and ranking page.        |
 |               | Quiz feature implemented and tested.        |    
-| 7             | Post feature Implemented and tested.        | 
-|               | Like feature Implemented and tested.        |                                                                        
+| 7             | Comment feature Implemented and tested.        | 
+|               | Profile feature Implemented and tested.        |                                                                        
 | 8             | Final application review and testing.                     |
 |               | Successful deployment of the Web Application.             |                                                              
 | 9             |                      PRESENTATION WEEK                    |        
