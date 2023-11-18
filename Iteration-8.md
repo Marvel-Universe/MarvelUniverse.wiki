@@ -16,7 +16,7 @@ In this crucial iteration, the project undertakes two pivotal milestones. The fi
 
 
 ## Acceptance Criteria
-1. All tasks were recorded on the [Project Board for Iteration 8](https://github.com/orgs/Marvel-Universe/projects/1/views/9).
+1. All tasks were recorded on the [Project Board for Iteration 8](https://github.com/orgs/Marvel-Universe/projects/4/views/9).
 2. All identified issues and bugs are addressed and resolved.
 3. The application is thoroughly tested, ensuring a smooth user experience.
 4. The web application is successfully deployed and accessible to the public.
