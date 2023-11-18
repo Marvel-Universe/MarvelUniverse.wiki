@@ -14,7 +14,7 @@ This is a wiki containing documentation for Marvel Universe
 * [Domain model](https://miro.com/app/board/uXjVNdOa0Qo=/?share_link_id=514388665087)
 * [[Class Diagram]]
 * [[Sequence Diagram]]
-* [[Project proposal slide]](https://www.canva.com/design/DAFwCO9Yhec/qyE5YoVGWvG7u55OwDyo7w/edit)
+* [Project proposal slide](https://www.canva.com/design/DAFwCO9Yhec/qyE5YoVGWvG7u55OwDyo7w/edit)
 
 
 ## Iteration Plans
