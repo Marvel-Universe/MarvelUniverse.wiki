@@ -15,7 +15,7 @@ The goal of Iteration 1 is to set up the foundational elements of the Marvel ent
 The key milestone for Iteration 1 is to have the project's foundational elements in place, including project documentation, version control, and initial design mock-ups. By the end of this iteration, the team should have a clear understanding of the project's scope and objectives.
 
 ## Acceptance Criteria
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/orgs/Marvel-Universe/projects/1/views/2).
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/orgs/Marvel-Universe/projects/4/views/2).
 1. A comprehensive project proposal document is created and available in the project repository.
 2. User stories are documented, providing a clear view of user requirements.
 3. A domain model is created, depicting the essential entities and their relationships.
