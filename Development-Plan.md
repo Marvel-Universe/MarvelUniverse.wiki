@@ -55,7 +55,8 @@ The application will be implemented in 8 iterations. Each iteration has a durati
 |               | Have quiz and ranking page.        |
 |               | Quiz feature implemented and tested.        |    
 | 7             | Comment feature Implemented and tested.        | 
-|               | Profile feature Implemented and tested.        |                                                                        
+|               | Profile feature Implemented and tested.        |  
+|               | About us page are implemented.        |                                                                                                                                              
 | 8             | Final application review and testing.                     |
 |               | Successful deployment of the Web Application.             |                                                              
 | 9             |                      PRESENTATION WEEK                    |        
