@@ -15,7 +15,7 @@ Iteration 2 will focus on three key milestones: setting up databases for user an
 
 
 ## Acceptance Criteria
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/orgs/Marvel-Universe/projects/1/views/3).
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/orgs/Marvel-Universe/projects/4/views/3).
 1. A Django project is initialized, and the project structure is in place.
 2. Database configurations are requested and configured for user and Marvel-related data storage.
 3. Django models are defined for user profiles, characters, comics, and series.
