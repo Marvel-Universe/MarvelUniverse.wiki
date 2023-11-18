@@ -8,7 +8,7 @@ Marvel Universe is a website designed to simplify the process of discovering, en
 * [[Vision Statement]]
 * [[Development Plan]]
 * [[Coding Guide]]
-* [[Retrospectives]
+* [[Retrospectives]]
 * [Project Proposal Document](https://docs.google.com/document/d/17MWg_lznrJSIvAkqDNpkHndn0Nf9Mlc92drvdHIghvA/edit#heading=h.vkq3s4w01uy9)
 * [Project Note](https://docs.google.com/document/d/1vdch_vzpDM0G8ZLSf7H6A2FcvPAH7noCqiYt7fLs2OA/edit#heading=h.vkq3s4w01uy9)
 
