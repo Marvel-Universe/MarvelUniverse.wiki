@@ -7,6 +7,7 @@ This is a wiki containing documentation for Marvel Universe
 * [[Vision Statement]]
 * [[Development Plan]]
 * [[Coding Guide]]
+* [[Project proposal document]]
 
 ## Design Documents
 * [Website Mock-up](https://www.figma.com/file/Wvt65InqZ3Gp9CX9xlUDHp/Marvel-Universe?type=design&node-id=0%3A1&mode=design&t=7plgw6rFLkbc505V-1)
