@@ -1,6 +1,6 @@
 # Marvel Universe Wiki
-This is a wiki containing documentation for Marvel Universe.
 Marvel Universe is a website designed to simplify the process of discovering, engaging, and reviews on Marvel series. It's like having a friendly guide by your side, helping you discover information, enjoy, and share your thoughts on all things Marvel. You're not just getting basic info here – it's a space where you can easily find any Marvel series and you're curious about. Read what others think, express your own opinions, and dive into the Marvel universe.
+
 
 ## Project Documentation
 * [[Requirements]]
@@ -8,6 +8,7 @@ Marvel Universe is a website designed to simplify the process of discovering, en
 * [[Vision Statement]]
 * [[Development Plan]]
 * [[Coding Guide]]
+* [[Retrospectives]
 * [Project Proposal Document](https://docs.google.com/document/d/17MWg_lznrJSIvAkqDNpkHndn0Nf9Mlc92drvdHIghvA/edit#heading=h.vkq3s4w01uy9)
 * [Project Note](https://docs.google.com/document/d/1vdch_vzpDM0G8ZLSf7H6A2FcvPAH7noCqiYt7fLs2OA/edit#heading=h.vkq3s4w01uy9)
 
@@ -31,16 +32,4 @@ Marvel Universe is a website designed to simplify the process of discovering, en
 * [[Iteration 7]]
 * [[Iteration 8]]
 * [[Iteration 9]]
-
-## Retrospectives
-* [[Retrospective of Iteration 1]]
-* [[Retrospective of Iteration 2]]
-* [[Retrospective of Iteration 3]]
-* [[Retrospective of Iteration 4]]
-* [[Retrospective of Iteration 5]]
-* [[Retrospective of Iteration 6]]
-* [[Retrospective of Iteration 7]]
-* [[Retrospective of Iteration 8]]
-* [[Retrospective of Iteration 9]]
-
 
