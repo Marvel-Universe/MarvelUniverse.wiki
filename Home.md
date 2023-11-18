@@ -1,3 +1,5 @@
+# Marvel Universe Wiki
+
 ## Project documentation
 * [[Requirements]]
 * [[User stories]]
