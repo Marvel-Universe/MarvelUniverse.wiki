@@ -13,7 +13,7 @@ In this iteration, two key milestones are targeted. First, the project aims to i
 
 
 ## Acceptance Criteria
-1. All tasks were recorded on the [Project Board for Iteration 6](https://github.com/orgs/Marvel-Universe/projects/1/views/7).
+1. All tasks were recorded on the [Project Board for Iteration 6](https://github.com/orgs/Marvel-Universe/projects/4/views/7).
 2. Authenticated users can view a dedicated list page displaying their favorite characters, series, and comics.
 3. Testing ensures accurate display and user-friendly navigation.
 4. Authenticated users can take quizzes related to the Marvel universe.
