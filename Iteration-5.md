@@ -11,7 +11,7 @@ In this iteration, the project aims to achieve two key milestones: enabling user
 
 
 ## Acceptance Criteria
-1. 1. All tasks were recorded on the [Project Board for Iteration 5](https://github.com/orgs/Marvel-Universe/projects/1/views/6).
+1. All tasks were recorded on the [Project Board for Iteration 5](https://github.com/orgs/Marvel-Universe/projects/1/views/6).
 2. Users can seamlessly navigate from the homepage to detailed descriptions of selected characters.
 3. The displayed information includes relevant and detailed content about the chosen characters.
 4. Authenticated users can mark their favorite characters.
