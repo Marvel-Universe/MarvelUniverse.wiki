@@ -1,17 +1,19 @@
 ## Goal
-The goal of Iteration 5 is to allow users to explore detailed descriptions of selected characters and enable authenticated users to mark their favorite characters.
+The goal of Iteration 6 is to enhance user experience by displaying a list of their favorites and introducing quiz functionality for authenticated users.
 
+This iteration aims to elevate user engagement by providing a personalized experience through the display of user favorites and introducing quiz functionality, contributing to a more interactive and enjoyable platform.
 ## Features
-1. Develop the functionality that allows users to navigate from the homepage to detailed descriptions of selected characters.
-2. Implement the feature for authenticated users to mark their favorite characters.
+
+1. Develop the feature to display a list page showcasing the authenticated user's favorite characters, series, and comics.
+2. Implement the ability for authenticated users to take quizzes related to the Marvel universe, with a dedicated ranking page.
 
 
 ## Milestone
-In this iteration, the project aims to achieve two key milestones: enabling users to effortlessly navigate to detailed descriptions of selected characters, ensuring a rich display of pertinent information, and implementing and thoroughly testing the feature allowing authenticated users to mark their favorite characters, thereby fostering seamless and functional user interaction within the platform.
+In this iteration, two key milestones are targeted. First, the project aims to implement and test a dedicated list page for users to view their favorite characters, series, and comics. The second milestone involves introducing quiz functionality, allowing authenticated users to test their Marvel knowledge, with a dedicated ranking page showcasing their scores. These milestones aim to enhance user engagement and enjoyment on the platform.
 
 
 ## Acceptance Criteria
-1. Users can seamlessly navigate from the homepage to detailed descriptions of selected characters.
-2. The displayed information includes relevant and detailed content about the chosen characters.
-3. Authenticated users can mark their favorite characters.
-4. The favorite marking functionality works seamlessly without issues.
+4. Authenticated users can view a dedicated list page displaying their favorite characters, series, and comics.
+3. Testing ensures accurate display and user-friendly navigation.
+2. Authenticated users can take quizzes related to the Marvel universe.
+1. A dedicated ranking page displays users' quiz scores accurately.
