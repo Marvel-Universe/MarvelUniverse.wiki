@@ -1,19 +1,21 @@
 ## Goal
-The goal of Iteration 6 is to enhance user experience by displaying a list of their favorites and introducing quiz functionality for authenticated users.
+The goal of Iteration 7 is to enhance user interaction by implementing a commenting feature for all content, enabling authenticated users to visit their own profiles, and introducing an "About Us" page.
 
-This iteration aims to elevate user engagement by providing a personalized experience through the display of user favorites and introducing quiz functionality, contributing to a more interactive and enjoyable platform.
+
 ## Features
 
-1. Develop the feature to display a list page showcasing the authenticated user's favorite characters, series, and comics.
-2. Implement the ability for authenticated users to take quizzes related to the Marvel universe, with a dedicated ranking page.
+1. Implement and thoroughly test the ability for users to leave comments on all types of content, fostering community engagement.
+2. Develop and test the functionality that allows authenticated users to visit their own profiles, providing a personalized user experience.
+3. Implement an "About Us" page to provide information about the platform, its purpose, and the team behind it.
 
 
 ## Milestone
-In this iteration, two key milestones are targeted. First, the project aims to implement and test a dedicated list page for users to view their favorite characters, series, and comics. The second milestone involves introducing quiz functionality, allowing authenticated users to test their Marvel knowledge, with a dedicated ranking page showcasing their scores. These milestones aim to enhance user engagement and enjoyment on the platform.
+In Iteration 7, the project embarks on three pivotal milestones. Firstly, the implementation and rigorous testing of a commenting feature across all platform content is prioritized, allowing users to actively engage with and share their thoughts on characters, series, and comics. The second milestone focuses on developing and testing a profile feature, enabling authenticated users to seamlessly visit their own profiles, fostering a more personalized user experience. Finally, the iteration includes the creation of an "About Us" page, providing valuable insights into the platform's purpose and introducing the team behind it. These milestones collectively contribute to enhancing user interaction, community engagement, and transparency within the platform.
 
 
 ## Acceptance Criteria
-1. Authenticated users can view a dedicated list page displaying their favorite characters, series, and comics.
-2. Testing ensures accurate display and user-friendly navigation.
-3. Authenticated users can take quizzes related to the Marvel universe.
-4. A dedicated ranking page displays users' quiz scores accurately.
+1. Users can leave comments on characters, series, comics, and other platform content.
+2. Testing ensures accurate comment submission, display, and user interaction.
+3. Authenticated users can visit their own profiles.
+4. Testing ensures the accurate display of user information and a seamless user experience.
+5. The "About Us" page is successfully implemented, providing relevant information about the platform's purpose and the team.
