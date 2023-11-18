@@ -1,4 +1,5 @@
-# Marvel Universe's Wiki
+# Marvel Universe Wiki
+This is a wiki containing documentation for Marvel Universe
 
 ## Project documentation
 * [[Requirements]]
