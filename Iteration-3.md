@@ -1,5 +1,5 @@
 ## Goal
-The goal of Iteration 3 is to design the homepage, implement navigation features, and provide users with an overview of characters, comics, series, and reviews.
+The goal of Iteration 3 is to design the homepage, implement navigation features, and provide users with an overview of characters, comics and series.
 
 ## Features
 1. Design the homepage with engaging illustrations of popular characters, series, and comics.
