@@ -5,7 +5,7 @@ The goal of Iteration 3 is to design the homepage, implement navigation features
 1. Design the homepage with engaging illustrations of popular characters, series, and comics.
 2. Implement alphabetical search functionality, enabling users to search for characters, comics, and series.
 3. Create a navigation bar for seamless user interaction and exploration.
-4. Display lists of characters, comics, series, and reviews on the homepage.
+4. Display lists of characters, comics and series on the homepage.
 5. Add a link on the homepage to provide access to another relevant page.
 6. Finalize the homepage design, ensuring all features are fully integrated and functional.
 
