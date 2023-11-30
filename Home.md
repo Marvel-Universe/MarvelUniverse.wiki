@@ -15,7 +15,7 @@ Marvel Universe is a website designed to simplify the process of discovering, en
 ## Design Documents
 * [Website Mock-up](https://www.figma.com/file/Wvt65InqZ3Gp9CX9xlUDHp/Marvel-Universe?type=design&node-id=0%3A1&mode=design&t=7plgw6rFLkbc505V-1)
 * [Use Case Diagram](https://drive.google.com/file/d/1tBuyk-5R5GHf71h0bGNxn9ZICG_sU2wh/view?usp=sharing)
-* [Domain model](https://miro.com/app/board/uXjVNdOa0Qo=/?share_link_id=378824962076)
+* [Domain model](https://drive.google.com/file/d/16xMjZCBNwjxO1IkqpjIa4zbShZIMKE1I/view?usp=sharing)
 * [[Class Diagram]]
 * [[Sequence Diagram]]
 * [Project Proposal Slide](https://www.canva.com/design/DAFwCO9Yhec/GvffmaQ5VvcL0pEGHG3tmA/view?utm_content=DAFwCO9Yhec&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
