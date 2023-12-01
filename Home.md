@@ -19,6 +19,7 @@ Marvel Universe is a website designed to simplify the process of discovering, en
 * [Class Diagram](https://drive.google.com/file/d/1oYV2WfOrI56m7Z7WnH9XKUq5JaFAk9R_/view?usp=sharing)
 * [[Sequence Diagram]]
 * [Project Proposal Slide](https://www.canva.com/design/DAFwCO9Yhec/GvffmaQ5VvcL0pEGHG3tmA/view?utm_content=DAFwCO9Yhec&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+* [Project Presentation Slide](https://www.canva.com/design/DAF1XEJYmxw/rTk2PGxkwpzp2pV8TBkcPg/view?utm_content=DAF1XEJYmxw&utm_campaign=designshare&utm_medium=link&utm_source=editor)
 
 
 ## Iteration Plans
