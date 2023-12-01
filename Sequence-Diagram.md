@@ -1,14 +1,14 @@
 ## Comment
-![Comment Sequence Diagram](sequence_diagram/Comment.png)
+![Comment Sequence Diagram](https://github.com/Marvel-Universe/MarvelUniverse/blob/main/sequence_diagram/comment.png)
 
 ## Favorite
-![Favorite Sequence Diagram](sequence_diagram/Favorite.png)
+![Favorite Sequence Diagram](https://github.com/Marvel-Universe/MarvelUniverse/blob/main/sequence_diagram/favorite.png)
 
 ## Quiz
-![Quiz Sequence Diagram](https://drive.google.com/file/d/1l88y4IjNbkH90b9-iKdW-pZo8w39tFAW/view?usp=sharing)
+![Quiz Sequence Diagram](https://github.com/Marvel-Universe/MarvelUniverse/blob/main/sequence_diagram/Quiz.png)
 
 ## Search
-![Search Sequence Diagram](https://drive.google.com/file/d/1l88y4IjNbkH90b9-iKdW-pZo8w39tFAW/view?usp=sharing)
+![Search Sequence Diagram](https://github.com/Marvel-Universe/MarvelUniverse/blob/main/sequence_diagram/Search.png)
 
 ## Change User's profile image
-![Change User's profile image Diagram](https://drive.google.com/file/d/1l88y4IjNbkH90b9-iKdW-pZo8w39tFAW/view?usp=sharing)
+![Change User's profile image Diagram](https://github.com/Marvel-Universe/MarvelUniverse/blob/main/sequence_diagram/profile.png)
